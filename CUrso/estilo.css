@@ -1,0 +1,27 @@
+#titulo {
+    text-align: center;
+    text-size-adjust: calc(109);
+}
+
+.texto {
+    text-align: center;
+    font-size: 30px;
+}
+
+#titulo-principal {}
+
+#titulo-principal {
+    color: white;
+    text-align: center;
+    
+}
+
+
+#compacto {
+    background-color: gray;
+}
+
+#body{
+    background-color: black;
+    background: url(./platacoes.jpg);
+}s
